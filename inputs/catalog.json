@@ -1,0 +1,134 @@
+[
+  {
+    "id": "001",
+    "name": "丹顶鹤",
+    "series": "RED-CROWNED CRANE",
+    "category": "飞禽走兽",
+    "year": 1963,
+    "value": 20,
+    "caption": "晨光照进芦苇荡。三道墨线勾出鹤羽，朱红日轮与鹤顶遥相呼应。",
+    "tilt": -3,
+    "used": false
+  },
+  {
+    "id": "002",
+    "name": "穿越雪岭",
+    "series": "ALPINE RAIL",
+    "category": "交通探索",
+    "year": 1958,
+    "value": 35,
+    "caption": "蒸汽越过雪线，远山被压成两层靛蓝。铁轨从画面下沿向车头收拢。",
+    "tilt": 2,
+    "used": true
+  },
+  {
+    "id": "003",
+    "name": "南国香橙",
+    "series": "SWEET ORANGE",
+    "category": "草木花果",
+    "year": 1982,
+    "value": 10,
+    "caption": "深绿底版上套印两枚柑橘。白花和细小的果皮斑点保留了植物图谱的观察尺度。",
+    "tilt": -1,
+    "used": false
+  },
+  {
+    "id": "004",
+    "name": "海岬灯塔",
+    "series": "CAPE LIGHT",
+    "category": "山川地标",
+    "year": 1976,
+    "value": 80,
+    "caption": "风从海面吹向岬角。灯塔的红色横带与赭石屋顶，在两版青蓝中辨出航向。",
+    "tilt": 3,
+    "used": false
+  },
+  {
+    "id": "005",
+    "name": "星际飞行",
+    "series": "SPACE FLIGHT",
+    "category": "交通探索",
+    "year": 1969,
+    "value": 50,
+    "caption": "偏心的红色星球和极细的轨道线围出一条斜轴，银白火箭沿这条轴线升空。",
+    "tilt": 2,
+    "used": false
+  },
+  {
+    "id": "006",
+    "name": "蓝凤蝶",
+    "series": "BLUE SWALLOWTAIL",
+    "category": "飞禽走兽",
+    "year": 1986,
+    "value": 15,
+    "caption": "对称的翅脉在暖黄纸上铺开。后翅两点朱红，像标在标本旁的识别记号。",
+    "tilt": -3,
+    "used": false
+  },
+  {
+    "id": "007",
+    "name": "漓江清晓",
+    "series": "RIVER AT DAWN",
+    "category": "山川地标",
+    "year": 1972,
+    "value": 40,
+    "caption": "层层青绿由浅入深，帆船留在两岸的空隙里。水面仅用短线示意。",
+    "tilt": 1.5,
+    "used": true
+  },
+  {
+    "id": "008",
+    "name": "郁金香",
+    "series": "SCARLET TULIPS",
+    "category": "草木花果",
+    "year": 1991,
+    "value": 60,
+    "caption": "三枝郁金香略向外张。花瓣用绯红、胭脂和橙色区分前后，叶面沿中脉折出明暗。",
+    "tilt": -2,
+    "used": false
+  },
+  {
+    "id": "009",
+    "name": "远洋帆影",
+    "series": "OCEAN CLIPPER",
+    "category": "交通探索",
+    "year": 1965,
+    "value": 30,
+    "caption": "三根桅杆牵住层叠白帆。线条顺着海风向左弯，船尾留一道细金线。",
+    "tilt": -2,
+    "used": false
+  },
+  {
+    "id": "010",
+    "name": "雪地赤狐",
+    "series": "WINTER FOX",
+    "category": "飞禽走兽",
+    "year": 1998,
+    "value": 25,
+    "caption": "一尾暖橘盘在雪地上。松林剪影与蓝灰色雪坡压低了冬日的天际线。",
+    "tilt": 3,
+    "used": true
+  },
+  {
+    "id": "011",
+    "name": "秋山古塔",
+    "series": "AUTUMN PAGODA",
+    "category": "山川地标",
+    "year": 1979,
+    "value": 45,
+    "caption": "五重檐由小到大，压在落日之前。山脚浓密的枫红衬出屋顶的墨色轮廓。",
+    "tilt": 1,
+    "used": false
+  },
+  {
+    "id": "012",
+    "name": "白玉兰",
+    "series": "WHITE MAGNOLIA",
+    "category": "草木花果",
+    "year": 1989,
+    "value": 55,
+    "caption": "枝桠呈对角伸展，奶白花瓣从老枝旁探出。灰粉底色呼应花瓣背面的淡紫。",
+    "tilt": -2,
+    "used": false
+  }
+]

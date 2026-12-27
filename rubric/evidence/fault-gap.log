@@ -1,0 +1,13 @@
+Chromium 160.0.8195.19 Node v22.22.3 DPR 1
+step=1 case-1.json 首次打开 x=880 raw=208 columns=208,208,208,208 gaps=16,16,16
+PASS step=1 raw 先读 #reading[data-raw] [desk.png]
+PASS step=1 #width 核对输入框的当前值 [desk.png]
+PASS step=1 #reading 核对显示值 [desk.png]
+PASS step=1 layout 实测净宽、分类区、各列和间距 [desk.png]
+PASS step=1 scan 扫描截图首行卡片左右边缘 [desk.png]
+step=2 case-2.json 单项修改 x=976 raw=232 columns=229,229,229,229 gaps=20,20,20
+PASS step=2 raw 先读 #reading[data-raw] [replay-2.png]
+PASS step=2 #width 核对输入框的当前值 [replay-2.png]
+PASS step=2 #reading 核对显示值 [replay-2.png]
+FAIL step=2 layout 实测净宽、分类区、各列和间距 [replay-2.png]
+FAIL first difference step=2 layout expected=[976,184,[232,232,232,232],[16,16,16]] actual=[976,184,[229,229,229,229],[20,20,20]]

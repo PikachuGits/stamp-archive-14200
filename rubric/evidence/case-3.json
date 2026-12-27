@@ -1,0 +1,13 @@
+{
+  "x": 880,
+  "min": 720,
+  "max": 976,
+  "columns": 4,
+  "gap": 16,
+  "mobile": {
+    "width": 390,
+    "padding": 16,
+    "columns": 2,
+    "gap": 12
+  }
+}

@@ -1,0 +1,5080 @@
+{
+  "mode": "--all",
+  "environment": {
+    "node": "v22.22.3",
+    "deviceScaleFactor": 1,
+    "locale": "zh-CN",
+    "timezoneId": "UTC",
+    "colorScheme": "light",
+    "reducedMotion": "reduce",
+    "chromium": "160.0.8195.19"
+  },
+  "checks": [
+    {
+      "id": "step=1 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=1 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=1 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=1 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=1 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=2 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 232,
+      "actual": 232,
+      "result": "是",
+      "screenshot": "replay-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=2 #width",
+      "action": "核对输入框的当前值",
+      "expected": "976",
+      "actual": "976",
+      "result": "是",
+      "screenshot": "replay-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=2 #reading",
+      "action": "核对显示值",
+      "expected": "232",
+      "actual": "232",
+      "result": "是",
+      "screenshot": "replay-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=2 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "replay-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=2 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "actual": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "result": "是",
+      "screenshot": "replay-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=3 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=3 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=3 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=3 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "step=3 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F5 step=4",
+      "action": "损坏输入副本使用安全初值并告警",
+      "expected": [
+        880,
+        208,
+        "true",
+        true
+      ],
+      "actual": [
+        880,
+        208,
+        "true",
+        true
+      ],
+      "result": "是",
+      "screenshot": "replay-4.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F5 step=5",
+      "action": "损坏输入副本使用安全初值并告警",
+      "expected": [
+        880,
+        208,
+        "true",
+        true
+      ],
+      "actual": [
+        880,
+        208,
+        "true",
+        true
+      ],
+      "result": "是",
+      "screenshot": "replay-5.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk open raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk open #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk open #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk open layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk open scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V1 desk",
+      "action": "逐个锚点与控件防重叠检查",
+      "expected": {
+        "spec": "inputs/design/measurements.json#desk",
+        "max": 1,
+        "overflow": [],
+        "collisions": []
+      },
+      "actual": {
+        "max": 0.1875,
+        "overflow": [],
+        "collisions": [],
+        "rects": {
+          "header": [
+            0,
+            0,
+            1280,
+            82
+          ],
+          ".mast": [
+            88,
+            5,
+            1104,
+            76
+          ],
+          ".identity img": [
+            88,
+            26,
+            43,
+            34
+          ],
+          "#summary": [
+            312,
+            96,
+            880,
+            76
+          ],
+          "h1": [
+            312,
+            111.5,
+            120.8125,
+            45
+          ],
+          "#sort": [
+            1084,
+            114,
+            108,
+            40
+          ],
+          "#categories": [
+            88,
+            168,
+            184,
+            236
+          ],
+          ".field": [
+            88,
+            514,
+            116,
+            40
+          ],
+          "#apply": [
+            212,
+            514,
+            60,
+            40
+          ],
+          "#reading": [
+            240.40625,
+            568.5,
+            31.59375,
+            27
+          ],
+          "#reset": [
+            88,
+            610,
+            184,
+            40
+          ],
+          "#gallery": [
+            312,
+            172,
+            880,
+            926
+          ],
+          ".mat": [
+            313,
+            173,
+            206,
+            224
+          ],
+          ".caption": [
+            313,
+            397,
+            206,
+            72
+          ],
+          ".air": [
+            92,
+            688,
+            176,
+            112
+          ],
+          "#categories button:nth-child(1)": [
+            88,
+            168,
+            184,
+            44
+          ],
+          "#categories button:nth-child(2)": [
+            88,
+            216,
+            184,
+            44
+          ],
+          "#categories button:nth-child(3)": [
+            88,
+            264,
+            184,
+            44
+          ],
+          "#categories button:nth-child(4)": [
+            88,
+            312,
+            184,
+            44
+          ],
+          "#categories button:nth-child(5)": [
+            88,
+            360,
+            184,
+            44
+          ],
+          ".card:nth-child(1)": [
+            312,
+            172,
+            208,
+            298
+          ],
+          ".card:nth-child(2)": [
+            536,
+            172,
+            208,
+            298
+          ],
+          ".card:nth-child(3)": [
+            760,
+            172,
+            208,
+            298
+          ],
+          ".card:nth-child(4)": [
+            984,
+            172,
+            208,
+            298
+          ],
+          ".card:nth-child(5)": [
+            312,
+            486,
+            208,
+            298
+          ],
+          ".card:nth-child(6)": [
+            536,
+            486,
+            208,
+            298
+          ],
+          ".card:nth-child(7)": [
+            760,
+            486,
+            208,
+            298
+          ],
+          ".card:nth-child(8)": [
+            984,
+            486,
+            208,
+            298
+          ],
+          ".card:nth-child(9)": [
+            312,
+            800,
+            208,
+            298
+          ],
+          ".card:nth-child(10)": [
+            536,
+            800,
+            208,
+            298
+          ],
+          ".card:nth-child(11)": [
+            760,
+            800,
+            208,
+            298
+          ],
+          ".card:nth-child(12)": [
+            984,
+            800,
+            208,
+            298
+          ]
+        },
+        "pass": true
+      },
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V2 desk",
+      "action": "逐像素比较并单列字形边缘",
+      "expected": {
+        "rawExclusive": 0.000001,
+        "anchorInclusive": 1,
+        "solidChannelInclusive": 2,
+        "solidRatioExclusive": 0.001,
+        "maeInclusive": 6,
+        "bad32Inclusive": 0.075,
+        "stampMaeInclusive": 14
+      },
+      "actual": {
+        "pass": true,
+        "regions": [
+          {
+            "name": "header",
+            "pixels": 20020,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "paper",
+            "pixels": 20720,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "active",
+            "pixels": 840,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "submit",
+            "pixels": 156,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat0",
+            "pixels": 1104,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower0",
+            "pixels": 960,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat1",
+            "pixels": 1104,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower1",
+            "pixels": 960,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter1",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat2",
+            "pixels": 1104,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower2",
+            "pixels": 960,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter2",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat3",
+            "pixels": 1104,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower3",
+            "pixels": 960,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter3",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "row",
+            "pixels": 10560,
+            "failed": 0,
+            "max": 0
+          }
+        ],
+        "solid": {
+          "size": 78552,
+          "failed": 0,
+          "ratio": 0
+        },
+        "mae": 0.6208955439814815,
+        "bad32": 0.0017699652777777779,
+        "changed": 225750,
+        "stampMae": [
+          1.8087869162087913,
+          1.6879793383699633,
+          1.5664348672161172,
+          1.544921875,
+          1.6456473214285714,
+          1.6093106112637363,
+          1.4003262362637363,
+          1.3407308836996337
+        ],
+        "textEdges": {
+          "count": 16651,
+          "over2": 350,
+          "mae": 0.654055
+        },
+        "heat": "desk-heat.png"
+      },
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F1 desk",
+      "action": "12 枚图稿均来自单独矢量文件",
+      "expected": [
+        [
+          "art/001.svg",
+          160,
+          200
+        ],
+        [
+          "art/002.svg",
+          160,
+          200
+        ],
+        [
+          "art/003.svg",
+          160,
+          200
+        ],
+        [
+          "art/004.svg",
+          160,
+          200
+        ],
+        [
+          "art/005.svg",
+          160,
+          200
+        ],
+        [
+          "art/006.svg",
+          160,
+          200
+        ],
+        [
+          "art/007.svg",
+          160,
+          200
+        ],
+        [
+          "art/008.svg",
+          160,
+          200
+        ],
+        [
+          "art/009.svg",
+          160,
+          200
+        ],
+        [
+          "art/010.svg",
+          160,
+          200
+        ],
+        [
+          "art/011.svg",
+          160,
+          200
+        ],
+        [
+          "art/012.svg",
+          160,
+          200
+        ]
+      ],
+      "actual": [
+        [
+          "art/001.svg",
+          160,
+          200
+        ],
+        [
+          "art/002.svg",
+          160,
+          200
+        ],
+        [
+          "art/003.svg",
+          160,
+          200
+        ],
+        [
+          "art/004.svg",
+          160,
+          200
+        ],
+        [
+          "art/005.svg",
+          160,
+          200
+        ],
+        [
+          "art/006.svg",
+          160,
+          200
+        ],
+        [
+          "art/007.svg",
+          160,
+          200
+        ],
+        [
+          "art/008.svg",
+          160,
+          200
+        ],
+        [
+          "art/009.svg",
+          160,
+          200
+        ],
+        [
+          "art/010.svg",
+          160,
+          200
+        ],
+        [
+          "art/011.svg",
+          160,
+          200
+        ],
+        [
+          "art/012.svg",
+          160,
+          200
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk apply raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 232,
+      "actual": 232,
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk apply #width",
+      "action": "核对输入框的当前值",
+      "expected": "976",
+      "actual": "976",
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk apply #reading",
+      "action": "核对显示值",
+      "expected": "232",
+      "actual": "232",
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk apply layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk apply scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "actual": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V1 wide",
+      "action": "逐个锚点与控件防重叠检查",
+      "expected": {
+        "spec": "inputs/design/measurements.json#wide",
+        "max": 1,
+        "overflow": [],
+        "collisions": []
+      },
+      "actual": {
+        "max": 0.1875,
+        "overflow": [],
+        "collisions": [],
+        "rects": {
+          "header": [
+            0,
+            0,
+            1280,
+            82
+          ],
+          ".mast": [
+            40,
+            5,
+            1200,
+            76
+          ],
+          ".identity img": [
+            40,
+            26,
+            43,
+            34
+          ],
+          "#summary": [
+            264,
+            96,
+            976,
+            76
+          ],
+          "h1": [
+            264,
+            111.5,
+            120.8125,
+            45
+          ],
+          "#sort": [
+            1132,
+            114,
+            108,
+            40
+          ],
+          "#categories": [
+            40,
+            168,
+            184,
+            236
+          ],
+          ".field": [
+            40,
+            514,
+            116,
+            40
+          ],
+          "#apply": [
+            164,
+            514,
+            60,
+            40
+          ],
+          "#reading": [
+            192.40625,
+            568.5,
+            31.59375,
+            27
+          ],
+          "#reset": [
+            40,
+            610,
+            184,
+            40
+          ],
+          "#gallery": [
+            264,
+            172,
+            976,
+            926
+          ],
+          ".mat": [
+            265,
+            173,
+            230,
+            224
+          ],
+          ".caption": [
+            265,
+            397,
+            230,
+            72
+          ],
+          ".air": [
+            44,
+            688,
+            176,
+            112
+          ],
+          "#categories button:nth-child(1)": [
+            40,
+            168,
+            184,
+            44
+          ],
+          "#categories button:nth-child(2)": [
+            40,
+            216,
+            184,
+            44
+          ],
+          "#categories button:nth-child(3)": [
+            40,
+            264,
+            184,
+            44
+          ],
+          "#categories button:nth-child(4)": [
+            40,
+            312,
+            184,
+            44
+          ],
+          "#categories button:nth-child(5)": [
+            40,
+            360,
+            184,
+            44
+          ],
+          ".card:nth-child(1)": [
+            264,
+            172,
+            232,
+            298
+          ],
+          ".card:nth-child(2)": [
+            512,
+            172,
+            232,
+            298
+          ],
+          ".card:nth-child(3)": [
+            760,
+            172,
+            232,
+            298
+          ],
+          ".card:nth-child(4)": [
+            1008,
+            172,
+            232,
+            298
+          ],
+          ".card:nth-child(5)": [
+            264,
+            486,
+            232,
+            298
+          ],
+          ".card:nth-child(6)": [
+            512,
+            486,
+            232,
+            298
+          ],
+          ".card:nth-child(7)": [
+            760,
+            486,
+            232,
+            298
+          ],
+          ".card:nth-child(8)": [
+            1008,
+            486,
+            232,
+            298
+          ],
+          ".card:nth-child(9)": [
+            264,
+            800,
+            232,
+            298
+          ],
+          ".card:nth-child(10)": [
+            512,
+            800,
+            232,
+            298
+          ],
+          ".card:nth-child(11)": [
+            760,
+            800,
+            232,
+            298
+          ],
+          ".card:nth-child(12)": [
+            1008,
+            800,
+            232,
+            298
+          ]
+        },
+        "pass": true
+      },
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V2 wide",
+      "action": "逐像素比较并单列字形边缘",
+      "expected": {
+        "rawExclusive": 0.000001,
+        "anchorInclusive": 1,
+        "solidChannelInclusive": 2,
+        "solidRatioExclusive": 0.001,
+        "maeInclusive": 6,
+        "bad32Inclusive": 0.075,
+        "stampMaeInclusive": 14
+      },
+      "actual": {
+        "pass": true,
+        "regions": [
+          {
+            "name": "header",
+            "pixels": 20020,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "paper",
+            "pixels": 20720,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "active",
+            "pixels": 840,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "submit",
+            "pixels": 156,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat0",
+            "pixels": 1248,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower0",
+            "pixels": 1080,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat1",
+            "pixels": 1248,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower1",
+            "pixels": 1080,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter1",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat2",
+            "pixels": 1248,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower2",
+            "pixels": 1080,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter2",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat3",
+            "pixels": 1248,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower3",
+            "pixels": 1080,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter3",
+            "pixels": 6000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "row",
+            "pixels": 11712,
+            "failed": 0,
+            "max": 0
+          }
+        ],
+        "solid": {
+          "size": 80760,
+          "failed": 0,
+          "ratio": 0
+        },
+        "mae": 0.6208984375,
+        "bad32": 0.0017664930555555557,
+        "changed": 225912,
+        "stampMae": [
+          1.623274579228243,
+          1.5097367610837438,
+          1.3974625410509032,
+          1.3919206691297208,
+          1.4674350882594418,
+          1.4427147475369457,
+          1.2605770217569787,
+          1.2040101600985222
+        ],
+        "textEdges": {
+          "count": 16605,
+          "over2": 350,
+          "mae": 0.655867
+        },
+        "heat": "wide-heat.png"
+      },
+      "result": "是",
+      "screenshot": "wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 desk",
+      "action": "点击列车票查看年、面值和档号",
+      "expected": [
+        "穿越雪岭",
+        "No. 002",
+        "1958",
+        "35 P",
+        "交通探索"
+      ],
+      "actual": [
+        "穿越雪岭",
+        "No. 002",
+        "1958",
+        "35 P",
+        "交通探索"
+      ],
+      "result": "是",
+      "screenshot": "desk-detail.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 desk",
+      "action": "键盘向右翻页并点击上一枚",
+      "expected": [
+        "南国香橙",
+        "穿越雪岭"
+      ],
+      "actual": [
+        "南国香橙",
+        "穿越雪岭"
+      ],
+      "result": "是",
+      "screenshot": "desk-detail.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 desk",
+      "action": "关闭弹窗后检查选中提示",
+      "expected": [
+        "002",
+        "已选中"
+      ],
+      "actual": [
+        "002",
+        "已选中"
+      ],
+      "result": "是",
+      "screenshot": "desk-selected.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 1 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 1 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 1 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 1 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 1 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 desk 1",
+      "action": "连续重置，控件和画面均回到首次打开",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 desk pixels 1",
+      "action": "重置与首屏逐像素比较，含圆角边缘",
+      "expected": {
+        "ratioBelow": 0.001
+      },
+      "actual": {
+        "over": 0,
+        "ratio": 0
+      },
+      "result": "是",
+      "screenshot": "desk-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 2 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 2 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 2 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 2 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        880,
+        184,
+        [
+          208,
+          208,
+          208,
+          208
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "desk reset 2 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 208
+        }
+      ],
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 desk 2",
+      "action": "连续重置，控件和画面均回到首次打开",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 desk pixels 2",
+      "action": "重置与首屏逐像素比较，含圆角边缘",
+      "expected": {
+        "ratioBelow": 0.001
+      },
+      "actual": {
+        "over": 0,
+        "ratio": 0
+      },
+      "result": "是",
+      "screenshot": "desk-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-0.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \" \"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        " ",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        " ",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"abc\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "abc",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "abc",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"NaN\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "NaN",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "NaN",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-3.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"Infinity\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "Infinity",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "Infinity",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-4.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"-1\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "-1",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "-1",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-5.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"719.999\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "719.999",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "719.999",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-6.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"976.001\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "976.001",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "976.001",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-7.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"0\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "0",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "0",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-8.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"88e1\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "88e1",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "88e1",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-9.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"881.2345\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "881.2345",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "881.2345",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-10.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"8.8.0\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "8.8.0",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "8.8.0",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-11.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 desk \"880px\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "880px",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "actual": [
+        "880px",
+        "true",
+        true,
+        232,
+        "232",
+        976,
+        [
+          232,
+          232,
+          232,
+          232
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-error-12.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 desk 1",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "1",
+        [
+          "001",
+          "006",
+          "010"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "1",
+        [
+          "001",
+          "006",
+          "010"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "desk-theme-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 desk 2",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "2",
+        [
+          "003",
+          "008",
+          "012"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "2",
+        [
+          "003",
+          "008",
+          "012"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "desk-theme-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 desk 3",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "3",
+        [
+          "004",
+          "007",
+          "011"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "3",
+        [
+          "004",
+          "007",
+          "011"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "desk-theme-3.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 desk 4",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "4",
+        [
+          "002",
+          "005",
+          "009"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "4",
+        [
+          "002",
+          "005",
+          "009"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "desk-theme-4.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 desk 0",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "0",
+        [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "共 12 枚"
+      ],
+      "actual": [
+        "0",
+        [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "共 12 枚"
+      ],
+      "result": "是",
+      "screenshot": "desk-theme-0.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F7 desk asc",
+      "action": "按年份重新排序",
+      "expected": [
+        "asc",
+        [
+          "002",
+          "001",
+          "009",
+          "005",
+          "007",
+          "004",
+          "011",
+          "003",
+          "006",
+          "012",
+          "008",
+          "010"
+        ]
+      ],
+      "actual": [
+        "asc",
+        [
+          "002",
+          "001",
+          "009",
+          "005",
+          "007",
+          "004",
+          "011",
+          "003",
+          "006",
+          "012",
+          "008",
+          "010"
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-asc.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F7 desk desc",
+      "action": "按年份重新排序",
+      "expected": [
+        "desc",
+        [
+          "010",
+          "008",
+          "012",
+          "006",
+          "003",
+          "011",
+          "004",
+          "007",
+          "005",
+          "009",
+          "001",
+          "002"
+        ]
+      ],
+      "actual": [
+        "desc",
+        [
+          "010",
+          "008",
+          "012",
+          "006",
+          "003",
+          "011",
+          "004",
+          "007",
+          "005",
+          "009",
+          "001",
+          "002"
+        ]
+      ],
+      "result": "是",
+      "screenshot": "desk-desc.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F8 desk",
+      "action": "收藏后筛出唯一档号",
+      "expected": [
+        "1",
+        [
+          "001"
+        ],
+        "true"
+      ],
+      "actual": [
+        "1",
+        [
+          "001"
+        ],
+        "true"
+      ],
+      "result": "是",
+      "screenshot": "desk-saved.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F8 desk",
+      "action": "详情取消收藏后空态",
+      "expected": [
+        "0",
+        0,
+        "暂无收藏"
+      ],
+      "actual": [
+        "0",
+        0,
+        "暂无收藏"
+      ],
+      "result": "是",
+      "screenshot": "desk-empty.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F9 desk",
+      "action": "空态返回主墙并打开指南",
+      "expected": [
+        12,
+        true
+      ],
+      "actual": [
+        12,
+        true
+      ],
+      "result": "是",
+      "screenshot": "desk-guide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F11 desk",
+      "action": "筛选后改宽，保留年份顺序与选中档号",
+      "expected": [
+        [
+          "010",
+          "006",
+          "001"
+        ],
+        "010",
+        232
+      ],
+      "actual": [
+        [
+          "010",
+          "006",
+          "001"
+        ],
+        "010",
+        232
+      ],
+      "result": "是",
+      "screenshot": "desk-keep.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F11 desk reset",
+      "action": "清空筛选、排序、临时选中并还原输入",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "desk-restored.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 control 720",
+      "action": "确认输入后错误提示清除",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "screenshot": "control-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 720 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 168,
+      "actual": 168,
+      "result": "是",
+      "screenshot": "decimal-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 720 #width",
+      "action": "核对输入框的当前值",
+      "expected": "720",
+      "actual": "720",
+      "result": "是",
+      "screenshot": "decimal-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 720 #reading",
+      "action": "核对显示值",
+      "expected": "168",
+      "actual": "168",
+      "result": "是",
+      "screenshot": "decimal-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 720 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        720,
+        184,
+        [
+          168,
+          168,
+          168,
+          168
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        720,
+        184,
+        [
+          168,
+          168,
+          168,
+          168
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "decimal-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 720 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 392,
+          "width": 168
+        },
+        {
+          "left": 576,
+          "width": 168
+        },
+        {
+          "left": 760,
+          "width": 168
+        },
+        {
+          "left": 944,
+          "width": 168
+        }
+      ],
+      "actual": [
+        {
+          "left": 392,
+          "width": 168
+        },
+        {
+          "left": 576,
+          "width": 168
+        },
+        {
+          "left": 760,
+          "width": 168
+        },
+        {
+          "left": 944,
+          "width": 168
+        }
+      ],
+      "result": "是",
+      "screenshot": "decimal-720.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 control 881",
+      "action": "确认输入后错误提示清除",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "screenshot": "control-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 881 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208.25,
+      "actual": 208.25,
+      "result": "是",
+      "screenshot": "decimal-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 881 #width",
+      "action": "核对输入框的当前值",
+      "expected": "881",
+      "actual": "881",
+      "result": "是",
+      "screenshot": "decimal-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 881 #reading",
+      "action": "核对显示值",
+      "expected": "208.25",
+      "actual": "208.25",
+      "result": "是",
+      "screenshot": "decimal-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 881 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        881,
+        184,
+        [
+          208.25,
+          208.25,
+          208.25,
+          208.25
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        881,
+        184,
+        [
+          208.25,
+          208.25,
+          208.25,
+          208.25
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "decimal-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 881 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 311.5,
+          "width": 208.25
+        },
+        {
+          "left": 535.75,
+          "width": 208.25
+        },
+        {
+          "left": 760,
+          "width": 208.25
+        },
+        {
+          "left": 984.25,
+          "width": 208.25
+        }
+      ],
+      "actual": [
+        {
+          "left": 312,
+          "width": 208
+        },
+        {
+          "left": 536,
+          "width": 208
+        },
+        {
+          "left": 760,
+          "width": 208
+        },
+        {
+          "left": 984,
+          "width": 209
+        }
+      ],
+      "result": "是",
+      "screenshot": "decimal-881.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 control 912.345",
+      "action": "确认输入后错误提示清除",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "screenshot": "control-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 912.345 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 216.08625,
+      "actual": 216.08625,
+      "result": "是",
+      "screenshot": "decimal-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 912.345 #width",
+      "action": "核对输入框的当前值",
+      "expected": "912.345",
+      "actual": "912.345",
+      "result": "是",
+      "screenshot": "decimal-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 912.345 #reading",
+      "action": "核对显示值",
+      "expected": "216.09",
+      "actual": "216.09",
+      "result": "是",
+      "screenshot": "decimal-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 912.345 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        912.345,
+        184,
+        [
+          216.08625,
+          216.08625,
+          216.08625,
+          216.08625
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        912.34375,
+        184,
+        [
+          216.078125,
+          216.09375,
+          216.078125,
+          216.09375
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "decimal-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 912.345 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 295.8275,
+          "width": 216.08625
+        },
+        {
+          "left": 527.9137499999999,
+          "width": 216.08625
+        },
+        {
+          "left": 760,
+          "width": 216.08625
+        },
+        {
+          "left": 992.08625,
+          "width": 216.08625
+        }
+      ],
+      "actual": [
+        {
+          "left": 296,
+          "width": 216
+        },
+        {
+          "left": 528,
+          "width": 216
+        },
+        {
+          "left": 760,
+          "width": 216
+        },
+        {
+          "left": 992,
+          "width": 216
+        }
+      ],
+      "result": "是",
+      "screenshot": "decimal-912.345.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 control 975.999",
+      "action": "确认输入后错误提示清除",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "screenshot": "control-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 975.999 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 231.99975,
+      "actual": 231.99975,
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 975.999 #width",
+      "action": "核对输入框的当前值",
+      "expected": "975.999",
+      "actual": "975.999",
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 975.999 #reading",
+      "action": "核对显示值",
+      "expected": "232",
+      "actual": "232",
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 975.999 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        975.999,
+        184,
+        [
+          231.99975,
+          231.99975,
+          231.99975,
+          231.99975
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        975.984375,
+        184,
+        [
+          231.984375,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 975.999 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 264.0005,
+          "width": 231.99975
+        },
+        {
+          "left": 512.00025,
+          "width": 231.99975
+        },
+        {
+          "left": 760,
+          "width": 231.99975
+        },
+        {
+          "left": 1007.9997500000001,
+          "width": 231.99975
+        }
+      ],
+      "actual": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 control 976",
+      "action": "确认输入后错误提示清除",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "screenshot": "control-976.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 976 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 232,
+      "actual": 232,
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 976 #width",
+      "action": "核对输入框的当前值",
+      "expected": "976",
+      "actual": "976",
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 976 #reading",
+      "action": "核对显示值",
+      "expected": "232",
+      "actual": "232",
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 976 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "actual": [
+        976,
+        184,
+        [
+          232,
+          232,
+          232,
+          232
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q2 976 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "actual": [
+        {
+          "left": 264,
+          "width": 232
+        },
+        {
+          "left": 512,
+          "width": 232
+        },
+        {
+          "left": 760,
+          "width": 232
+        },
+        {
+          "left": 1008,
+          "width": 232
+        }
+      ],
+      "result": "是",
+      "screenshot": "decimal-975.999.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F10",
+      "action": "连续提交后立即重置，两帧后无过期结果",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 880,
+        "rail": 184,
+        "widths": [
+          208,
+          208,
+          208,
+          208
+        ],
+        "gaps": [
+          16,
+          16,
+          16
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前4 列，每卡 208 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "burst.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket open raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket open #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket open #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket open layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "actual": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket open scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "actual": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V1 pocket",
+      "action": "逐个锚点与控件防重叠检查",
+      "expected": {
+        "spec": "inputs/design/measurements.json#pocket",
+        "max": 1,
+        "overflow": [],
+        "collisions": []
+      },
+      "actual": {
+        "max": 0.1875,
+        "overflow": [],
+        "collisions": [],
+        "rects": {
+          "header": [
+            0,
+            0,
+            390,
+            66
+          ],
+          ".mast": [
+            16,
+            5,
+            358,
+            60
+          ],
+          ".identity img": [
+            16,
+            21,
+            36,
+            28
+          ],
+          "#summary": [
+            16,
+            66,
+            358,
+            68
+          ],
+          "h1": [
+            16,
+            85,
+            96.8125,
+            36
+          ],
+          "#sort": [
+            276,
+            83,
+            98,
+            40
+          ],
+          "#categories": [
+            16,
+            134,
+            358,
+            36
+          ],
+          ".field": [
+            16,
+            214,
+            107.96875,
+            40
+          ],
+          "#apply": [
+            131.96875,
+            214,
+            60,
+            40
+          ],
+          "#reading": [
+            224.96875,
+            213,
+            36.84375,
+            40
+          ],
+          "#reset": [
+            311,
+            213,
+            62,
+            40
+          ],
+          "#gallery": [
+            16,
+            296,
+            358,
+            1584
+          ],
+          ".mat": [
+            17,
+            297,
+            171,
+            188
+          ],
+          ".caption": [
+            17,
+            485,
+            171,
+            64
+          ],
+          "#compact": [
+            16,
+            261,
+            358,
+            24
+          ],
+          "#categories button:nth-child(1)": [
+            16,
+            134,
+            66,
+            36
+          ],
+          "#categories button:nth-child(2)": [
+            89,
+            134,
+            66,
+            36
+          ],
+          "#categories button:nth-child(3)": [
+            162,
+            134,
+            66,
+            36
+          ],
+          "#categories button:nth-child(4)": [
+            235,
+            134,
+            66,
+            36
+          ],
+          "#categories button:nth-child(5)": [
+            308,
+            134,
+            66,
+            36
+          ],
+          ".card:nth-child(1)": [
+            16,
+            296,
+            173,
+            254
+          ],
+          ".card:nth-child(2)": [
+            201,
+            296,
+            173,
+            254
+          ],
+          ".card:nth-child(3)": [
+            16,
+            562,
+            173,
+            254
+          ],
+          ".card:nth-child(4)": [
+            201,
+            562,
+            173,
+            254
+          ],
+          ".card:nth-child(5)": [
+            16,
+            828,
+            173,
+            254
+          ],
+          ".card:nth-child(6)": [
+            201,
+            828,
+            173,
+            254
+          ],
+          ".card:nth-child(7)": [
+            16,
+            1094,
+            173,
+            254
+          ],
+          ".card:nth-child(8)": [
+            201,
+            1094,
+            173,
+            254
+          ],
+          ".card:nth-child(9)": [
+            16,
+            1360,
+            173,
+            254
+          ],
+          ".card:nth-child(10)": [
+            201,
+            1360,
+            173,
+            254
+          ],
+          ".card:nth-child(11)": [
+            16,
+            1626,
+            173,
+            254
+          ],
+          ".card:nth-child(12)": [
+            201,
+            1626,
+            173,
+            254
+          ]
+        },
+        "pass": true
+      },
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V2 pocket",
+      "action": "逐像素比较并单列字形边缘",
+      "expected": {
+        "rawExclusive": 0.000001,
+        "anchorInclusive": 1,
+        "solidChannelInclusive": 2,
+        "solidRatioExclusive": 0.001,
+        "maeInclusive": 6,
+        "bad32Inclusive": 0.075,
+        "stampMaeInclusive": 14
+      },
+      "actual": {
+        "pass": true,
+        "regions": [
+          {
+            "name": "header",
+            "pixels": 4972,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "paper",
+            "pixels": 4440,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "active",
+            "pixels": 208,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "submit",
+            "pixels": 156,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat0",
+            "pixels": 894,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower0",
+            "pixels": 785,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "mat1",
+            "pixels": 894,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "lower1",
+            "pixels": 785,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "gutter1",
+            "pixels": 4000,
+            "failed": 0,
+            "max": 0
+          },
+          {
+            "name": "row",
+            "pixels": 2864,
+            "failed": 0,
+            "max": 0
+          }
+        ],
+        "solid": {
+          "size": 19998,
+          "failed": 0,
+          "ratio": 0
+        },
+        "mae": 1.1645764977518531,
+        "bad32": 0.005362133916636287,
+        "changed": 72604,
+        "stampMae": [
+          2.8429877423851106,
+          3.147388595088755,
+          2.7778051080227932,
+          2.7150924445537656
+        ],
+        "textEdges": {
+          "count": 9489,
+          "over2": 388,
+          "mae": 0.580181
+        },
+        "heat": "pocket-heat.png"
+      },
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V3",
+      "action": "核对手机实际卡宽文字",
+      "expected": "宽屏预设 · 当前双列，每卡 173 px",
+      "actual": "宽屏预设 · 当前双列，每卡 173 px",
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F1 pocket",
+      "action": "12 枚图稿均来自单独矢量文件",
+      "expected": [
+        [
+          "art/001.svg",
+          160,
+          200
+        ],
+        [
+          "art/002.svg",
+          160,
+          200
+        ],
+        [
+          "art/003.svg",
+          160,
+          200
+        ],
+        [
+          "art/004.svg",
+          160,
+          200
+        ],
+        [
+          "art/005.svg",
+          160,
+          200
+        ],
+        [
+          "art/006.svg",
+          160,
+          200
+        ],
+        [
+          "art/007.svg",
+          160,
+          200
+        ],
+        [
+          "art/008.svg",
+          160,
+          200
+        ],
+        [
+          "art/009.svg",
+          160,
+          200
+        ],
+        [
+          "art/010.svg",
+          160,
+          200
+        ],
+        [
+          "art/011.svg",
+          160,
+          200
+        ],
+        [
+          "art/012.svg",
+          160,
+          200
+        ]
+      ],
+      "actual": [
+        [
+          "art/001.svg",
+          160,
+          200
+        ],
+        [
+          "art/002.svg",
+          160,
+          200
+        ],
+        [
+          "art/003.svg",
+          160,
+          200
+        ],
+        [
+          "art/004.svg",
+          160,
+          200
+        ],
+        [
+          "art/005.svg",
+          160,
+          200
+        ],
+        [
+          "art/006.svg",
+          160,
+          200
+        ],
+        [
+          "art/007.svg",
+          160,
+          200
+        ],
+        [
+          "art/008.svg",
+          160,
+          200
+        ],
+        [
+          "art/009.svg",
+          160,
+          200
+        ],
+        [
+          "art/010.svg",
+          160,
+          200
+        ],
+        [
+          "art/011.svg",
+          160,
+          200
+        ],
+        [
+          "art/012.svg",
+          160,
+          200
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket apply raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 232,
+      "actual": 232,
+      "result": "是",
+      "screenshot": "pocket-wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket apply #width",
+      "action": "核对输入框的当前值",
+      "expected": "976",
+      "actual": "976",
+      "result": "是",
+      "screenshot": "pocket-wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket apply #reading",
+      "action": "核对显示值",
+      "expected": "232",
+      "actual": "232",
+      "result": "是",
+      "screenshot": "pocket-wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket apply layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "actual": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket apply scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "actual": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "result": "是",
+      "screenshot": "pocket-wide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 pocket",
+      "action": "点击列车票查看年、面值和档号",
+      "expected": [
+        "穿越雪岭",
+        "No. 002",
+        "1958",
+        "35 P",
+        "交通探索"
+      ],
+      "actual": [
+        "穿越雪岭",
+        "No. 002",
+        "1958",
+        "35 P",
+        "交通探索"
+      ],
+      "result": "是",
+      "screenshot": "pocket-detail.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 pocket",
+      "action": "键盘向右翻页并点击上一枚",
+      "expected": [
+        "南国香橙",
+        "穿越雪岭"
+      ],
+      "actual": [
+        "南国香橙",
+        "穿越雪岭"
+      ],
+      "result": "是",
+      "screenshot": "pocket-detail.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F2 pocket",
+      "action": "关闭弹窗后检查选中提示",
+      "expected": [
+        "002",
+        "已选中"
+      ],
+      "actual": [
+        "002",
+        "已选中"
+      ],
+      "result": "是",
+      "screenshot": "pocket-selected.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 1 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 1 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 1 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 1 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "actual": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 1 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "actual": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 pocket 1",
+      "action": "连续重置，控件和画面均回到首次打开",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 pocket pixels 1",
+      "action": "重置与首屏逐像素比较，含圆角边缘",
+      "expected": {
+        "ratioBelow": 0.001
+      },
+      "actual": {
+        "over": 2,
+        "ratio": 0.0000060760724267833275
+      },
+      "result": "是",
+      "screenshot": "pocket-reset-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 2 raw",
+      "action": "先读 #reading[data-raw]",
+      "expected": 208,
+      "actual": 208,
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 2 #width",
+      "action": "核对输入框的当前值",
+      "expected": "880",
+      "actual": "880",
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 2 #reading",
+      "action": "核对显示值",
+      "expected": "208",
+      "actual": "208",
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 2 layout",
+      "action": "实测净宽、分类区、各列和间距",
+      "expected": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "actual": [
+        358,
+        358,
+        [
+          173,
+          173
+        ],
+        [
+          12
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "pocket reset 2 scan",
+      "action": "扫描截图首行卡片左右边缘",
+      "expected": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "actual": [
+        {
+          "left": 16,
+          "width": 173
+        },
+        {
+          "left": 201,
+          "width": 173
+        }
+      ],
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 pocket 2",
+      "action": "连续重置，控件和画面均回到首次打开",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F3 pocket pixels 2",
+      "action": "重置与首屏逐像素比较，含圆角边缘",
+      "expected": {
+        "ratioBelow": 0.001
+      },
+      "actual": {
+        "over": 2,
+        "ratio": 0.0000060760724267833275
+      },
+      "result": "是",
+      "screenshot": "pocket-reset-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 pocket \"\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "actual": [
+        "",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-error-0.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 pocket \"abc\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "abc",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "actual": [
+        "abc",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-error-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F4 pocket \"977\"",
+      "action": "报错指向 x，保留上次有效视图和错误输入",
+      "expected": [
+        "977",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "actual": [
+        "977",
+        "true",
+        true,
+        232,
+        "232",
+        358,
+        [
+          173,
+          173
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-error-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 pocket 1",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "1",
+        [
+          "001",
+          "006",
+          "010"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "1",
+        [
+          "001",
+          "006",
+          "010"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "pocket-theme-1.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 pocket 2",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "2",
+        [
+          "003",
+          "008",
+          "012"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "2",
+        [
+          "003",
+          "008",
+          "012"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "pocket-theme-2.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 pocket 3",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "3",
+        [
+          "004",
+          "007",
+          "011"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "3",
+        [
+          "004",
+          "007",
+          "011"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "pocket-theme-3.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 pocket 4",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "4",
+        [
+          "002",
+          "005",
+          "009"
+        ],
+        "共 3 枚"
+      ],
+      "actual": [
+        "4",
+        [
+          "002",
+          "005",
+          "009"
+        ],
+        "共 3 枚"
+      ],
+      "result": "是",
+      "screenshot": "pocket-theme-4.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F6 pocket 0",
+      "action": "逐个点击主题，核对入选档号和计数",
+      "expected": [
+        "0",
+        [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "共 12 枚"
+      ],
+      "actual": [
+        "0",
+        [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "共 12 枚"
+      ],
+      "result": "是",
+      "screenshot": "pocket-theme-0.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F7 pocket asc",
+      "action": "按年份重新排序",
+      "expected": [
+        "asc",
+        [
+          "002",
+          "001",
+          "009",
+          "005",
+          "007",
+          "004",
+          "011",
+          "003",
+          "006",
+          "012",
+          "008",
+          "010"
+        ]
+      ],
+      "actual": [
+        "asc",
+        [
+          "002",
+          "001",
+          "009",
+          "005",
+          "007",
+          "004",
+          "011",
+          "003",
+          "006",
+          "012",
+          "008",
+          "010"
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-asc.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F7 pocket desc",
+      "action": "按年份重新排序",
+      "expected": [
+        "desc",
+        [
+          "010",
+          "008",
+          "012",
+          "006",
+          "003",
+          "011",
+          "004",
+          "007",
+          "005",
+          "009",
+          "001",
+          "002"
+        ]
+      ],
+      "actual": [
+        "desc",
+        [
+          "010",
+          "008",
+          "012",
+          "006",
+          "003",
+          "011",
+          "004",
+          "007",
+          "005",
+          "009",
+          "001",
+          "002"
+        ]
+      ],
+      "result": "是",
+      "screenshot": "pocket-desc.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F8 pocket",
+      "action": "收藏后筛出唯一档号",
+      "expected": [
+        "1",
+        [
+          "001"
+        ],
+        "true"
+      ],
+      "actual": [
+        "1",
+        [
+          "001"
+        ],
+        "true"
+      ],
+      "result": "是",
+      "screenshot": "pocket-saved.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F8 pocket",
+      "action": "详情取消收藏后空态",
+      "expected": [
+        "0",
+        0,
+        "暂无收藏"
+      ],
+      "actual": [
+        "0",
+        0,
+        "暂无收藏"
+      ],
+      "result": "是",
+      "screenshot": "pocket-empty.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F9 pocket",
+      "action": "空态返回主墙并打开指南",
+      "expected": [
+        12,
+        true
+      ],
+      "actual": [
+        12,
+        true
+      ],
+      "result": "是",
+      "screenshot": "pocket-guide.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F11 pocket",
+      "action": "筛选后改宽，保留年份顺序与选中档号",
+      "expected": [
+        [
+          "010",
+          "006",
+          "001"
+        ],
+        "010",
+        232
+      ],
+      "actual": [
+        [
+          "010",
+          "006",
+          "001"
+        ],
+        "010",
+        232
+      ],
+      "result": "是",
+      "screenshot": "pocket-keep.png",
+      "log": "run.log"
+    },
+    {
+      "id": "F11 pocket reset",
+      "action": "清空筛选、排序、临时选中并还原输入",
+      "expected": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "actual": {
+        "raw": 208,
+        "text": "208",
+        "input": "880",
+        "gallery": 358,
+        "rail": 358,
+        "widths": [
+          173,
+          173
+        ],
+        "gaps": [
+          12
+        ],
+        "ids": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "007",
+          "008",
+          "009",
+          "010",
+          "011",
+          "012"
+        ],
+        "selected": null,
+        "active": "0",
+        "sort": "id",
+        "error": "",
+        "invalid": "false",
+        "compact": "宽屏预设 · 当前双列，每卡 173 px",
+        "highlight": null
+      },
+      "result": "是",
+      "screenshot": "pocket-restored.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 320",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        2,
+        true
+      ],
+      "actual": [
+        216.08625,
+        2,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-320.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 360",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        2,
+        true
+      ],
+      "actual": [
+        216.08625,
+        2,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-360.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 390",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        2,
+        true
+      ],
+      "actual": [
+        216.08625,
+        2,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-390.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 600",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        2,
+        true
+      ],
+      "actual": [
+        216.08625,
+        2,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-600.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 760",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        2,
+        true
+      ],
+      "actual": [
+        216.08625,
+        2,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-760.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 768",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        3,
+        true
+      ],
+      "actual": [
+        216.08625,
+        3,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-768.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 1024",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        3,
+        true
+      ],
+      "actual": [
+        216.08625,
+        3,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-1024.png",
+      "log": "run.log"
+    },
+    {
+      "id": "V4 1280",
+      "action": "改宽后跨断点，读数、实际列数和控件位置",
+      "expected": [
+        216.08625,
+        4,
+        true
+      ],
+      "actual": [
+        216.08625,
+        4,
+        true
+      ],
+      "result": "是",
+      "screenshot": "size-1280.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q3 fault",
+      "action": "子进程首差、退出码及注错证据",
+      "expected": [
+        "step=2 raw",
+        1,
+        "否",
+        232,
+        208
+      ],
+      "actual": [
+        "step=2 raw",
+        1,
+        "否",
+        232,
+        208
+      ],
+      "result": "是",
+      "screenshot": "negative-fault.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q3 stale-control",
+      "action": "子进程首差、退出码及注错证据",
+      "expected": [
+        "step=2 #width",
+        1,
+        "否"
+      ],
+      "actual": [
+        "step=2 #width",
+        1,
+        "否"
+      ],
+      "result": "是",
+      "screenshot": "negative-stale-control.png",
+      "log": "run.log"
+    },
+    {
+      "id": "Q3 fault-gap",
+      "action": "子进程首差、退出码及注错证据",
+      "expected": [
+        "step=2 layout",
+        1,
+        "否"
+      ],
+      "actual": [
+        "step=2 layout",
+        1,
+        "否"
+      ],
+      "result": "是",
+      "screenshot": "negative-fault-gap.png",
+      "log": "run.log"
+    }
+  ]
+}

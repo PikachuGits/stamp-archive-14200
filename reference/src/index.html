@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Posta · 邮品档案馆</title>
+  <link rel="icon" href="./art/brand.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="./fonts/posta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <div class="identity"><img src="./art/brand.svg" width="43" height="34" alt=""><span>Posta</span><b>邮品档案馆</b></div>
+      <nav aria-label="阅览工具">
+        <button id="help" aria-label="阅览指南"><i data-icon="book"></i><span>阅览指南</span></button>
+        <button id="favorites" aria-label="我的收藏" aria-pressed="false"><i data-icon="heart"></i><span>我的收藏</span><b>0</b></button>
+      </nav>
+    </div>
+  </header>
+  <noscript>请启用 JavaScript 查看邮品。</noscript>
+  <p id="fatal" hidden role="alert"></p>
+  <main class="shell">
+    <div id="summary">
+      <h1>全部邮品</h1><span id="total" aria-live="polite"></span>
+      <label id="sort"><i data-icon="sort"></i><span>档号顺序</span><i data-icon="down"></i>
+        <select aria-label="排序"><option value="id">档号顺序</option><option value="asc">年份升序</option><option value="desc">年份降序</option></select>
+      </label>
+    </div>
+    <aside aria-label="档案工具">
+      <section id="rail"><h2>主题分类</h2><nav id="categories" aria-label="主题分类"></nav></section>
+      <form novalidate>
+        <h2><i data-icon="sliders"></i>版面设置</h2>
+        <div class="edit">
+          <label for="width">画廊净宽（像素）</label>
+          <div class="entry">
+            <div class="field"><input id="width" name="x" type="text" autocomplete="off" inputmode="decimal" aria-describedby="error"><span>px</span></div>
+            <button id="apply">应用</button>
+          </div>
+        </div>
+        <div class="measure"><label for="reading">单卡宽度（像素）</label><output id="reading" for="width" aria-live="polite"></output></div>
+        <button type="button" id="reset"><i data-icon="reset"></i><span>重置</span></button>
+        <p id="error" role="alert" hidden></p>
+        <p id="compact"></p>
+      </form>
+      <img class="air" src="./art/air.svg" alt="" width="176" height="112">
+    </aside>
+    <section id="gallery" aria-label="藏品墙"></section>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <button class="close" aria-label="关闭"><i data-icon="close"></i></button>
+    <h2 id="guide-title">阅览指南</h2>
+    <h3>翻阅邮品</h3>
+    <p>按主题筛选，点票面查看大图、档号与印刷细节。用左右方向键翻页，按 Esc 关闭。爱心可收藏邮品，刷新后清空。</p>
+    <h3>调整版面</h3>
+    <p>输入 720 到 976 之间的画廊净宽，最多三位小数，点「应用」或按回车。宽屏四列等宽，列间距 16 像素。窗口较窄时自动适配，读数仍为宽屏预设。</p>
+    <p>「重置」恢复初始宽度、分类和排序，清除选中状态，保留收藏。</p>
+    <small>本馆 12 枚邮品均为虚构插图，面值单位 P。</small>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="detail-name">
+    <button class="close" aria-label="关闭"><i data-icon="close"></i></button>
+    <div class="enlarge"></div>
+    <div class="details">
+      <small id="series"></small><h2 id="detail-name"></h2>
+      <p id="description"></p><dl></dl>
+      <div class="foot">
+        <button id="previous" aria-label="上一枚"><i data-icon="back"></i></button>
+        <span id="position"></span>
+        <button id="next" aria-label="下一枚"><i data-icon="next"></i></button>
+        <button id="save" aria-pressed="false"></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

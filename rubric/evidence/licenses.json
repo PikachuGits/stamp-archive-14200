@@ -1,0 +1,50 @@
+{
+  "packages": [
+    {
+      "name": "playwright",
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "direct": true,
+      "files": [
+        "LICENSE",
+        "NOTICE",
+        "ThirdPartyNotices.txt",
+        "lib/matchers/expect.js.LICENSE",
+        "lib/transform/babelBundle.js.LICENSE",
+        "lib/transform/esmLoader.js.LICENSE"
+      ],
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.0.tgz"
+    },
+    {
+      "name": "playwright-core",
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "direct": false,
+      "files": [
+        "LICENSE",
+        "NOTICE",
+        "ThirdPartyNotices.txt",
+        "lib/serverRegistry.js.LICENSE",
+        "lib/utilsBundle.js.LICENSE",
+        "lib/webp_codec.LICENSE"
+      ],
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz"
+    },
+    {
+      "name": "pngjs",
+      "version": "7.0.0",
+      "license": "MIT",
+      "direct": true,
+      "files": [
+        "LICENSE"
+      ],
+      "source": "https://registry.npmjs.org/pngjs/-/pngjs-7.0.0.tgz"
+    }
+  ],
+  "fonts": {
+    "DM-OFL.txt": "e9d4ced9825bf03a6b634c37fe8ae974f6d1b80fbb0bd3ae9b089987e4dc541b",
+    "Noto-OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "dm-serif-display-latin-400-normal.woff2": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a",
+    "posta-sans.woff2": "3c0777aca82587d60b0360c16b76b6065e1546f8c03535f0847455254626054d"
+  }
+}
